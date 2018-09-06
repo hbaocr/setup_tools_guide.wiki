@@ -31,3 +31,21 @@ To have the "Hyperledger Fabric sample code"
 **Run example build your first network (byfn.sh)**
 
 `$ cd fabric-samples/first-network`
+
+To generates all of the certificates and keys for all our various network entities, including the genesis block used to bootstrap the ordering service and a collection of configuration transactions required to create a channel.
+
+`$ ./byfn.sh -m generate`
+
+To start the network with the following command:
+
+`$ ./byfn.sh -m up`
+
+Logs will appear in the command line, showing containers being launched, channels being created and joined, chaincode being installed, instantiated, and invoked on all the peers, as well as various transaction logs.
+
+Troubleshooting Note: 
+If you have difficulties with the two previous commands and you suspect that your Docker images may be at fault, you can start back from scratch, which will delete and untag the Docker images.
+
+`$ docker rmi -f $(docker images -q)`
+
+Once you run this command, return to the Installing Hyperledger Fabric Docker Images and Binaries page, at the beginning of this section.
+
