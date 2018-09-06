@@ -12,7 +12,7 @@
 
 # Install Hyperledger Fabric prerequisite
 
-* **Download the released Docker images for Hyperledger Fabric 1.2.0**
+##Download the released Docker images for Hyperledger Fabric 1.2.0
 
 `$ curl -sSL https://goo.gl/6wtTN5 | bash -s 1.2.0`
 
@@ -24,23 +24,23 @@ To see what docker images you are already successful to download
 
 `$ docker images`
 
-To have the "Hyperledger Fabric sample code"
+##Run example build your first network (byfn.sh)
+
+**To have the "Hyperledger Fabric sample code"**
 
 `$ git clone https://github.com/hyperledger/fabric-samples.git`
 
-* **Run example build your first network (byfn.sh)**
-
 `$ cd fabric-samples/first-network`
 
-To generates all of the certificates and keys for all our various network entities, including the genesis block used to bootstrap the ordering service and a collection of configuration transactions required to create a channel.
+**To generates all of the certificates and keys for all our various network entities, including the genesis block used to bootstrap the ordering service and a collection of configuration transactions required to create a channel.**
 
 `$ ./byfn.sh -m generate`
 
-To start the network with the following command:
+**To start the network with the following command:**
 
 `$ ./byfn.sh -m up`
 
-Logs will appear in the command line, showing containers being launched, channels being created and joined, chaincode being installed, instantiated, and invoked on all the peers, as well as various transaction logs.
+**Logs will appear in the command line, showing containers being launched, channels being created and joined, chaincode being installed, instantiated, and invoked on all the peers, as well as various transaction logs.**
 
 Do **Control+C** to exit the current execution
 
