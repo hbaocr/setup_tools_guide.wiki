@@ -33,3 +33,11 @@
   Check that the Go version is v1.8 or later:
 
   $ go version
+
+2. Setup GOPATH 
+
+  $ echo "export GOPATH=/usr/local/go" >>~/.profile
+  
+  $ echo "export $PATH:$GOPATH/bin" >>~/.profile
+
+ $ source ~/.profile
