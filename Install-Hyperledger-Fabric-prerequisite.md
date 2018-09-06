@@ -12,10 +12,12 @@
 
 # Install Hyperledger Fabric prerequisite
 
-**Download fabric 1.2.0**
+**Download the released Docker images for Hyperledger Fabric 1.2.0**
 
 `$ curl -sSL https://goo.gl/6wtTN5 | bash -s 1.2.0`
 
 or
 
 `$ curl -sSL http://bit.ly/2ysbOFE | bash -s 1.2.0`
+
+****
