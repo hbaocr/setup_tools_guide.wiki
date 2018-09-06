@@ -20,4 +20,12 @@ or
 
 `$ curl -sSL http://bit.ly/2ysbOFE | bash -s 1.2.0`
 
-****
+To see what docker images you are already successful to download
+
+`$ docker images`
+
+To have the "Hyperledger Fabric sample code"
+
+`$ git clone https://github.com/hyperledger/fabric-samples.git`
+
+`$ cd fabric-samples/first-network`
