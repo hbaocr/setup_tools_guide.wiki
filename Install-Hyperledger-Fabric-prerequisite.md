@@ -28,5 +28,6 @@ To have the "Hyperledger Fabric sample code"
 
 `$ git clone https://github.com/hyperledger/fabric-samples.git`
 
-**Run example **b**uild **y**our **f**irst **n**etwork (byfn.sh)**
+**Run example build your first network (byfn.sh)**
+
 `$ cd fabric-samples/first-network`
