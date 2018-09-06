@@ -39,7 +39,5 @@
 
   
    $ echo "export GOPATH=/usr/local/go" >>~/.profile
-  
-   $ echo "export $PATH:$GOPATH/bin" >>~/.profile
 
    $ source ~/.profile
