@@ -20,9 +20,9 @@
 
   `$ sudo curl -O https://storage.googleapis.com/golang/go1.10.3.linux-amd64.tar.gz `
 
-  Note: Switch out the black portion of the URL with the correct filename.
+   Note: Switch out the black portion of the URL with the correct filename.
   
- ` $ sudo tar -xvf go1.10.3.linux-amd64.tar.gz`
+  `$ sudo tar -xvf go1.10.3.linux-amd64.tar.gz`
  
   `$ sudo mv go /usr/local`
 
