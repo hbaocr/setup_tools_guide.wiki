@@ -34,10 +34,11 @@
 
   $ go version
 
-2. Setup GOPATH 
 
-  $ echo "export GOPATH=/usr/local/go" >>~/.profile
+2.**Setup GOPATH**
+
+   $ echo "export GOPATH=/usr/local/go" >>~/.profile
   
-  $ echo "export $PATH:$GOPATH/bin" >>~/.profile
+   $ echo "export $PATH:$GOPATH/bin" >>~/.profile
 
- $ source ~/.profile
+   $ source ~/.profile
