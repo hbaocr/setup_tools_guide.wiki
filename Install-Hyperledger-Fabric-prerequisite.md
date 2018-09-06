@@ -55,3 +55,6 @@ If you have difficulties with the two previous commands and you suspect that you
 
 Once you run this command, return to the Installing Hyperledger Fabric Docker Images and Binaries page, at the beginning of this section.
 
+
+[To see more details about this example here](https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html)
+
