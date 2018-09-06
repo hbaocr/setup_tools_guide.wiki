@@ -42,7 +42,13 @@ To start the network with the following command:
 
 Logs will appear in the command line, showing containers being launched, channels being created and joined, chaincode being installed, instantiated, and invoked on all the peers, as well as various transaction logs.
 
-Troubleshooting Note: 
+Do **Control+C** to exit the current execution
+
+Then, run the following command to kill your containers, remove the crypto material and four artifacts, and delete the chaincode images from your Docker Registry
+
+`$ ./byfn.sh -m down`
+
+**Troubleshooting Note:** 
 If you have difficulties with the two previous commands and you suspect that your Docker images may be at fault, you can start back from scratch, which will delete and untag the Docker images.
 
 `$ docker rmi -f $(docker images -q)`
