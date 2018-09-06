@@ -12,7 +12,7 @@
 
 # Install Hyperledger Fabric prerequisite
 
-##Download the released Docker images for Hyperledger Fabric 1.2.0
+## Download the released Docker images for Hyperledger Fabric 1.2.0
 
 `$ curl -sSL https://goo.gl/6wtTN5 | bash -s 1.2.0`
 
@@ -24,7 +24,7 @@ To see what docker images you are already successful to download
 
 `$ docker images`
 
-##Run example build your first network (byfn.sh)
+## Run example build your first network (byfn.sh)
 
 **To have the "Hyperledger Fabric sample code"**
 
