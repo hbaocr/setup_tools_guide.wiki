@@ -37,6 +37,7 @@
 
 2.**Setup GOPATH**
 
+  
    $ echo "export GOPATH=/usr/local/go" >>~/.profile
   
    $ echo "export $PATH:$GOPATH/bin" >>~/.profile
