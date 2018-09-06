@@ -10,4 +10,5 @@
 
 2.**Install NodeJs**
 
-  $ nvm install v8.11.4
+
+   $ nvm install v8.11.4
