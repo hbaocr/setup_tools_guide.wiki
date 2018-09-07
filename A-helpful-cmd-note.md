@@ -1,8 +1,8 @@
 # For note some helpful command
-## to list all hard disk on system
+## To list all hard disk on system
 `$ lsblk`
 
-## to mount a hard disk to system
+## To mount a hard disk to system
 
 **format disk (optional ) : xvdb the disk want to format as ext4 **
 
