@@ -4,7 +4,7 @@
 
 ## To mount a hard disk to system
 
-**format disk (optional ) : xvdb the disk want to format as ext4 **
+**format disk (optional ) : xvdb the disk want to format as ext4**
 
 `$ sudo mkfs -t ext4 /dev/xvdb`
 
