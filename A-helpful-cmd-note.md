@@ -11,3 +11,16 @@
 ## To mount hdd to system
 
 `sudo mount /dev/xvdb ~/ext-disk-mount/`
+
+## To stop all docker container
+
+`docker stop $(docker ps -aq)`
+
+## To Remove all containers
+
+`docker rm $(docker ps -aq)`
+
+## Remove all images
+
+ `docker rmi $(docker images -q)`
+
