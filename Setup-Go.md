@@ -40,3 +40,7 @@
    `$ echo "export GOPATH=/usr/local/go" >>~/.profile`
 
    `$ source ~/.profile`
+
+3.**Setup go dep management tools**
+
+[https://github.com/golang/dep](https://github.com/golang/dep)
