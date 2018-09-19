@@ -112,3 +112,27 @@
 **To get balance**
 
 `bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getbalance`
+
+## For BitcoinQt for mac
+
+* **Setup bitcoin core package as default. [bitcoin-0.16.3.tar.gz](https://bitcoincore.org/bin/bitcoin-core-0.16.3/bitcoin-0.16.3.tar.gz).**
+
+* The Bitcoin-Qt application execution will in this path /Applications/Bitcoin-Qt.app/Contents/MacOS/Bitcoin-Qt
+
+* Copy above bitcoin.conf to working folder (ex : /home/bitcoindata)
+
+* Jump to folder where you store bitcoin.conf. Then create the bash script file startBitcoinQt.sh
+
+> #!/bin/bash
+> /Applications/Bitcoin-Qt.app/Contents/MacOS/Bitcoin-Qt -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole
+
+* change mode 
+
+ chmod +x startBitcoinQt.sh
+
+* Do not directly run by default execution application. Run by this script startBitcoinQt.sh to start your stagging env
+
+./startBitcoinQt.sh
+
+
+
