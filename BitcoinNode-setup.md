@@ -72,7 +72,8 @@
 
 `bitcoind -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole`
 
-**Control + C to terminate test. Then create the the bash script to run.Create start.sh script**
+**Control + C to terminate test.Then create the the bash script to run.Create start.sh script**
+
 
 > #!/bin/bash
 > bitcoind -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole
@@ -81,8 +82,22 @@
 
 `chmod +x start.sh`
 
-## Run start.h as service with pm2
+
+## Run start.sh as service with pm2
 
 `pm2 start start.sh`
+
+## To check running service
+
+**To check network is open or not**
+
+`netstat -pant`
+
+**To check bitcoin rpc service run or not. Run bitcoin-cli***
+
+`bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getblockchaininfo`
+
+
+
 
 
