@@ -101,3 +101,14 @@
 
 `bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getpeerinfo`
 
+**To gen addr**
+
+`bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getnewaddress`
+
+**To generate new block**
+
+`bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass generate 1`
+
+**To get balance**
+
+`bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getbalance`
