@@ -24,33 +24,34 @@
 
 **file bitcoin.conf store in /home/dataBitcoin/dockershareData**
 
- `regtest=1`
+>  regtest=1
 
- `port=9002`
+>  port=9002
 
- `rpcuser=user`
+>  rpcuser=user
 
- `rpcpassword=pass`
+>  rpcpassword=pass
 
- `rpcport=9001`
+>  rpcport=9001
 
- `rpcbind=0.0.0.0`
+>  rpcbind=0.0.0.0
 
- `rpcallowip=::/0`
+>  rpcallowip=::/0
 
- `discover=0`
+>  discover=0
 
- `server=1`
+>  server=1
 
- `txindex=1`
+>  txindex=1
 
- `rpcssl=0`
+>  rpcssl=0
 
- `#if you have the server already run, please add them by using the following config`
+>  #if you have the server already run, please add them by using the following config
 
- `#addnode=54.190.57.49:9002`
+>  #addnode=54.190.57.49:9002
 
- `#addnode=127.0.0.1:9003`
+>  #addnode=127.0.0.1:9003
+
 
 ## Download bitcoind from [https://bitcoincore.org](https://bitcoincore.org)
 
@@ -73,9 +74,8 @@
 
 **Control + C to terminate test. Then create the the bash script to run.Create start.sh script**
 
-`#!/bin/bash`
-
-`bitcoind -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole`
+> #!/bin/bash
+> bitcoind -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole
 
 **change mode to let it run**
 
