@@ -124,6 +124,7 @@
 * Jump to folder where you store bitcoin.conf. Then create the bash script file startBitcoinQt.sh
 
 > #!/bin/bash
+
 > /Applications/Bitcoin-Qt.app/Contents/MacOS/Bitcoin-Qt -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole
 
 * change mode 
