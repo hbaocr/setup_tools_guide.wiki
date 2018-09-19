@@ -50,4 +50,34 @@
 
  `#addnode=127.0.0.1:18003`
 
+## Download bitcoind from [https://bitcoincore.org](https://bitcoincore.org)
+
+`cd /home/dataBitcoin/dockershareData`
+
+`wget https://bitcoincore.org/bin/bitcoin-core-0.16.3/bitcoin-0.16.3-x86_64-linux-gnu.tar.gz`
+
+`tar xvfz bitcoin-0.16.3-x86_64-linux-gnu.tar.gz`
+
+`cp -rf bitcoin-0.16.3/* /usr/`
+
+`which bitcoind`
+
+## Run bitcoind with previous bitcoin.conf
+[https://en.bitcoin.it/wiki/Running_Bitcoin](https://en.bitcoin.it/wiki/Running_Bitcoin)
+
+**To test cmd**
+
+`bitcoind -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole`
+
+**Control + C to terminate test. Then create the the bash script to run.Create start.sh script**
+
+`#!/bin/bash`
+
+`bitcoind -conf="${PWD}/bitcoin.conf" -datadir="${PWD}" -debug=1 -printtoconsole`
+
+**change mode to let it run**
+
+`chmod +x start.sh`
+
+
 
