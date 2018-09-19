@@ -93,11 +93,11 @@
 
 `netstat -pant`
 
-**To check bitcoin rpc service run or not. Run bitcoin-cli***
+**To check bitcoin rpc service run or not. Run bitcoin-cli**
 
 `bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getblockchaininfo`
 
+**To check peer info**
 
-
-
+`bitcoin-cli -regtest -rpcconnect=127.0.0.1 -rpcport=9001 -rpcuser=user -rpcpassword=pass getpeerinfo`
 
