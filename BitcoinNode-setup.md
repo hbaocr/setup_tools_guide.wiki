@@ -129,11 +129,11 @@
 
 * change mode 
 
- chmod +x startBitcoinQt.sh
+ `chmod +x startBitcoinQt.sh`
 
 * Do not directly run by default execution application. Run by this script startBitcoinQt.sh to start your stagging env
 
-./startBitcoinQt.sh
+`./startBitcoinQt.sh`
 
 
 
