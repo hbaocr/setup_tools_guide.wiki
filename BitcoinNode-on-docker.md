@@ -79,5 +79,8 @@
 
 `chmod +x start.sh`
 
+## Run start.h as service with pm2
+
+`pm2 start start.sh`
 
 
