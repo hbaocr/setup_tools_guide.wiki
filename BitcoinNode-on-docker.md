@@ -46,9 +46,11 @@
 
  `rpcssl=0`
 
- `#addnode=127.0.0.1:18002`
+ `#if you have the server already run, please add them by using the following config`
 
- `#addnode=127.0.0.1:18003`
+ `#addnode=54.190.57.49:9002`
+
+ `#addnode=127.0.0.1:9003`
 
 ## Download bitcoind from [https://bitcoincore.org](https://bitcoincore.org)
 
